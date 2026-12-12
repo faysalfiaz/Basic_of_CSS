@@ -11,12 +11,12 @@
   height: 300px;
   background-color: red;
   position: absolute;
-  top: 0;
+  top: 0; /* from the green box */
   left: 0;
   bottom: 0;
   right: 0;
   margin: auto;
-  border-radius: 50%;
+  border-radius: 50%; /* it makes the circle mainly*/
 }
 
 .lathi {
@@ -24,9 +24,9 @@
   height: 850px;
   background-color: rgb(27, 24, 24);
   position: absolute;
-  top: -10px;
-  left: -12px;
-  z-index: 10;
+  top: -10px; /* top part of lathi*/
+  left: -12px; /* value from right to left*/
+  z-index: 10; /* lathi show on the flag*/
 }
 .Name {
   text-align: center;
