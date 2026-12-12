@@ -2,7 +2,8 @@ table,
 tr,
 td {
   width: 400px;
-  border-collapse: collapse;
+  border-collapse: collapse; /* Merges double table borders into a single clean line */
+
   border: 5px solid green;
   text-align: center;
   background-color: red;
