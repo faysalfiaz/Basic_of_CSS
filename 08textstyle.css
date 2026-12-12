@@ -1,16 +1,15 @@
 h1 {
-    color: red;
-    background-color: yellow;
-    text-align: center;
+  color: red;
+  background-color: yellow;
+  text-align: center;
 }
 
 p {
-    color: blue;
-    background-color: lightgray;
-    text-transform: capitalize; /* Capitalizes the first letter of each word */
-    text-indent: 50px; /* text-indent: space for first word */
-    letter-spacing: 3px; /* letter-spacing: space inside word for each word */
-    word-spacing: 15px; /* word-spacing: space for each word to each word */
-    line-height: 2; /* Sets line spacing to double the font size */
-    
+  color: blue;
+  background-color: lightgray;
+  text-transform: capitalize; /* Capitalizes the first letter of each word */
+  text-indent: 50px; /* text-indent: space for first word & it is for just first word*/
+  letter-spacing: 3px; /* letter-spacing: space inside word for each word */
+  word-spacing: 15px; /* word-spacing: space for each word to each word */
+  line-height: 2; /* Sets line spacing to double the font size */
 }
