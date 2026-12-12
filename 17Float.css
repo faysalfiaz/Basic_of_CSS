@@ -1,6 +1,6 @@
 .Ramim {
   width: 200px;
-  float: left;
+  float: left; /* the text will be added after the picture */
 }
 
 .Box01,
@@ -9,8 +9,8 @@
 .Box04 {
   width: 100px;
   height: 100px;
-  float: left;
-  margin: 20px;
+  float: left; /* the boxs show as row */
+  margin: 20px; /* space from each box */
 }
 
 .Box01 {
