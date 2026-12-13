@@ -1,11 +1,11 @@
 img {
-  width: 300px;
+  width: 200px;
 }
 img:hover {
   opacity: 0.5;
 }
 .faysal {
-  width: 700px;
+  width: 500px;
   height: 400px;
   background: url(sprite_social.jpg) no-repeat center;
   background-size: cover; /*background-size: cover; scales a background image so that it completely fills its container without distorting its proportions.*/
@@ -20,6 +20,9 @@ p {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translate(
+    -50%,
+    -50%
+  ); /* Shifts the text left and up to center it perfectly */
   margin: 0;
 }
