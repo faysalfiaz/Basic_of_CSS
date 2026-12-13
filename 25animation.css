@@ -18,6 +18,7 @@
 }
 
 @keyframes square {
+  /* we use animation name square */
   0% {
     background-color: tomato;
     left: 0; /* here % is timing */
