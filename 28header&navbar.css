@@ -47,8 +47,8 @@ header {
   transition: all ease-in 0.5;
 }
 .navbar ul ul {
-  display: none; /* normally it is hide -- when we click it is showed */
+  display: none; /* hide the menue  */
 }
 .navbar ul li:hover > ul {
-  display: block; /*-- when we click it is showed */
+  display: block; /*-- show all the menu in service */
 }
