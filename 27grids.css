@@ -2,19 +2,19 @@
   /* here * means select all */
   margin: 0; /* clear all default value*/
   padding: 0; /* clear all default value*/
-  box-sizing: border-box; /* fix the box size */
-  background-color: #eee;
+  box-sizing: border-box; /* fix border & padding count from the fix space */
+  background-color: #646464;
   font-family: Arial, Helvetica, sans-serif;
   text-align: center;
-  color: whitesmoke;
+  color: rgb(138, 107, 107);
 }
 
 main {
-  width: 600px;
-  /* Or a percentage like 80% */
+  width: 700px;
+  /* here we donot need to add hight extra */
   margin: 10px auto;
   border: 1px solid #ddd;
-  display: grid;
+  display: grid; /* for this we can arrange as row or column */
   grid-template-rows: 60px 100px 200px 60px;
   /* Define all 7 rows */
   grid-template-columns: repeat(3, 1fr) 150px; /* here 3 means--> 3 column repat as same way and 150 px means 4th box */
@@ -29,7 +29,7 @@ main > div {
 
 .div1 {
   background-color: #ff4757;
-  grid-column: 1/-1;
+  grid-column: 1/-1; /* full */
 }
 
 .div2 {
