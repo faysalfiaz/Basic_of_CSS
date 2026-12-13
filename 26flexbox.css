@@ -1,14 +1,15 @@
 .flexbox {
   background-color: blueviolet;
   font-size: 35px;
-  display: flex;
+  display: flex; /* in row formate */
   flex-wrap: wrap; /* Allows items to move to the next line if space runs out */
-  flex-direction: row;
+  flex-direction: row; /* left to right */
   /* we can also do column */
   justify-content: center;
 }
 
 .flexbox > div {
+  /* select all the clss */
   background-color: aqua;
   margin: 5px;
   padding: 5px;
